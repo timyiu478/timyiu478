@@ -1,4 +1,4 @@
-*Fail fast, fail often, fail forward.*
+*Fail fast, fail often, fail forward, fail better.*
 
 <!--
 **timyiu478/timyiu478** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
